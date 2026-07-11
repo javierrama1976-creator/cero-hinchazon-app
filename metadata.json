@@ -1,0 +1,6 @@
+{
+  "name": "Reto 72h Cero Hinchazón",
+  "description": "Acompañante digital premium para el Reto de 72h Cero Hinchazón por Valentina Cruz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
